@@ -1,3 +1,4 @@
+<code>
 from oriole_service.app import *                                                                                                                   
 
 class LogService(App):
@@ -8,3 +9,4 @@ class LogService(App):
     def add(self, params={"param": "eric"}):
         self.log.debug("# %s(%s)" % ("add", params))
         return self._o(params)
+</code>
