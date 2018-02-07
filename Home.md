@@ -23,7 +23,7 @@
 
 ## 编写配置 services.cfg
 
-  [services/log.py](https://github.com/zhouxiaoxiang/oriole-service/wiki/services.cfg)
+  [services.cfg](https://github.com/zhouxiaoxiang/oriole-service/wiki/services.cfg)
 
 ## 编写服务 
 
