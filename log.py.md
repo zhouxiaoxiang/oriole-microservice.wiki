@@ -11,4 +11,5 @@ class LogService(App):
         # self.db.add()
         # self.db.commit()
         return self._o(params)
+)
 ```
