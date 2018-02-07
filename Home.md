@@ -8,7 +8,7 @@
 
 [【框架核心代码】](https://github.com/zhouxiaoxiang/oriole-service)
 
-**唯快不破**
+**oriole之禅：软件之道，唯快不破**
 
 ## 准备工作
 
