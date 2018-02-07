@@ -59,4 +59,6 @@
 
 ## 检查所有运行中的微服务
 
+  你能利用 `o s` 检查、使用所有服务.
+
 ![](https://github.com/zhouxiaoxiang/oriole-service/raw/master/docs/check_service.gif)
