@@ -2,7 +2,7 @@
 
 [![聊天](https://badges.gitter.im/zhouxiaoxiang/oriole-service.svg)](https://gitter.im/oriole-service/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link) [![测试](https://travis-ci.org/zhouxiaoxiang/oriole-service.svg?branch=master)](https://travis-ci.org/zhouxiaoxiang/oriole-service)
 
-** 唯快不破 **
+**唯快不破**
 
 ## 准备工作
 
