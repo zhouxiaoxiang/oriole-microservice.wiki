@@ -35,11 +35,6 @@
 
   [services/log.py](https://github.com/zhouxiaoxiang/oriole-service/wiki/log.py)
 
-## 单元测试
-```
-  o t log
-```
-
 ## 运行服务
 ```
   o r log
@@ -49,6 +44,7 @@
 ```
   o s
 ```
+
 ![](https://github.com/zhouxiaoxiang/oriole-service/raw/master/docs/run.gif)
 
 ## 停止服务
