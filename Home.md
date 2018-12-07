@@ -14,8 +14,8 @@
 
 1. 安装软件
 
-   具体安装方法取决于你的系统，都比较简单。
-   比如ubuntu使用apt-get，fedora使用yum。
+  具体安装方法取决于你的系统，都比较简单。
+  比如ubuntu使用apt-get，fedora使用yum。
 
  - python >= 3.6
  - mongodb
