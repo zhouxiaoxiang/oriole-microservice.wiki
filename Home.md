@@ -14,7 +14,8 @@
 
 1. 安装软件
 
-   具体安装方法取决于你的系统。
+   具体安装方法取决于你的系统，都比较简单。
+   比如ubuntu使用apt-get，fedora使用yum。
 
  - python >= 3.6
  - mongodb
@@ -22,20 +23,20 @@
  - rabbitmq
  - redis
 
-2. 安装oriole-service
+2. 安装微服务框架oriole-service
 ```
   pip install oriole-service
 ```
 
-## 编写配置 services.cfg
+## 编写微服务配置 services.cfg
 
   [services.cfg](https://github.com/zhouxiaoxiang/oriole-service/wiki/services.cfg)
 
-## 编写服务 
+## 编写微服务代码，比如日志服务
 
   [services/log.py](https://github.com/zhouxiaoxiang/oriole-service/wiki/log.py)
 
-## 运行服务
+## 运行日志服务
 ```
   o r log
 ```
@@ -47,17 +48,17 @@
 
 ![](https://github.com/zhouxiaoxiang/oriole-service/raw/master/docs/run.gif)
 
-## 停止服务
+## 停止日志服务
 ```
   o h log
 ```
-## 自动创建说明文档
+## 自动微服务文档
 ```
   o d
 ```
 ## 发布项目
 
-## 检查所有运行中的微服务
+## 检查所有运行中的微服务，使用`o s`可以查看所有联机的微服务
 
 ![](https://github.com/zhouxiaoxiang/oriole-service/raw/master/docs/check_service.gif)
 
