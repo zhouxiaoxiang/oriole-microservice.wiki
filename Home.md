@@ -38,11 +38,19 @@
   [services/log.py](https://github.com/zhouxiaoxiang/oriole-service/wiki/log.py)
 
 ## 运行日志服务
+
+  老风格使用`oriole run`，新风格统一使用`o r`
+
 ```
   o r log
 ```
 
 ## 运行控制台
+
+  老风格使用`oriole shell`，新风格统一使用`o s`
+
+  控制台中已经支持直接调用微服务，如：log_service.add()
+
 ```
   o s
 ```
