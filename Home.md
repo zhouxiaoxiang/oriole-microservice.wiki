@@ -49,7 +49,7 @@
 
   老风格使用`oriole shell`，新风格统一使用`o s`
 
-  控制台中已经支持直接调用微服务，如：log_service.add()
+  控制台中新的调用方式，如：`log_service.ping()`
 
 ```
   o s
