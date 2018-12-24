@@ -65,11 +65,22 @@
 ```
   o d
 ```
-## 发布项目
 
 ## 检查所有运行中的微服务，使用`o s`可以查看所有联机的微服务
 
 ![](https://github.com/zhouxiaoxiang/oriole-service/raw/master/docs/check_service.gif)
+
+## 创建镜像
+
+如果你没有docker的使用经验，那么本节可以略过，或者努力学会使用docker。
+
+创建镜像，如日志镜像。 
+
+```
+  o b log
+```
+
+现在，你可以将log_service镜像部署到kubernetes.
 
 ## 注意
 本软件可以自由使用，但是作者不对使用本软件出现的任何损失承担责任。
